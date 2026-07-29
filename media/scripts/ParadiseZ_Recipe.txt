@@ -1,0 +1,87 @@
+module Base {
+    imports { Base }
+
+    recipe Make Gunpowder
+    {
+        CompostBag=4,
+        Charcoal=10,
+        [Recipe.GetItemTypes.Petrol]=10,
+        keep Saucepan/Pot/BucketEmpty,
+        keep WoodenStick/Poolcue/Mop/Broom/HockeyStick/IceHockeyStick/CanoePadel/LeafRake/Rake/Paintbrush/TreeBranch/Plank,
+
+        Result:GunPowder=50,
+        Time:500.0,
+        Sound:Dismantle,
+        AnimNode : Disassemble,
+        Prop1 : WoodenStick,
+        Category:Engineer,
+        NeedToBeLearn:true,
+        CanBeDoneFromFloor : TRUE,
+    }
+    
+    recipe Make PvP Medkit
+    {
+        AlcoholRippedSheets=3,
+        Result:ParadiseZ.MedkitPvP,
+        Time:500.0,
+        Sound:ClothesRipping,
+        AnimNode : Disassemble,
+        Category:Health,
+        CanBeDoneFromFloor : TRUE,
+    
+    }
+
+    recipe Make AirTank
+    {
+        keep [Recipe.GetItemTypes.WeldingMask],
+        keep Wrench/PipeWrench,
+        Prop1:Source=2,
+
+        Result:TW.AirTank,
+        destroy Extinguisher/LyingExtinguisher,
+        BlowTorch=2,
+
+        AnimNode:Disassemble,
+        Time:250.0,
+        Category:Welding,
+    }
+
+    recipe Make Woodglue
+    {
+
+        Result:Woodglue,
+        Twigs=5/TreeBranch=1,
+        CanBeDoneFromFloor:true,
+        keep [Recipe.GetItemTypes.Saw],
+        destroy WaterPot/WaterSaucepan,
+        Glue=1,
+
+        OnCreate:Recipe.OnCreate.AddBaseIngredientToCookingVessel,
+        AnimNode:Disassemble,
+        Time:180.0,
+    }
+
+    recipe Make DuctTape
+    {
+
+        Result:DuctTape,
+        destroy RippedSheets=4,
+        Glue=1,
+
+        Garbagebag=1/GroceryBag1=4/GroceryBag2=4/GroceryBag3=4/GroceryBag4=4/GroceryBag5=4,
+        /* un comment the 2 lines below and comment the line above if you want to change the recipe to my recomended version instead */
+        /* Garbagebag, */
+        /* GroceryBag1=4/GroceryBag2=4/GroceryBag3=4/GroceryBag4=4/GroceryBag5=4, */
+
+        CanBeDoneFromFloor:true,
+        AnimNode:Disassemble,
+        Time:180.0,
+    }
+
+
+
+
+
+
+
+}

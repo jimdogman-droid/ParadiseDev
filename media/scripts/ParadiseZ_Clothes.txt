@@ -1,0 +1,231 @@
+
+
+module ParadiseZ {
+    imports { Base }	
+
+	item Shirt_ParadiseZ
+	{
+	    DisplayCategory = Clothing,
+		Type = Clothing,
+		DisplayName = Paradise Server Shirt,
+		ClothingItem = Tshirt_ParadiseZ,
+		BodyLocation = ShortSleeveShirt,
+		Icon = ParadiseZ,
+		BloodLocation = Shirt,
+        Insulation = 0.2,
+        WindResistance = 0.05,
+        FabricType = Cotton,
+        WorldStaticModel = TShirt_Ground,
+	}
+    
+	item Jacket_TheRange
+    {
+        DisplayCategory = Clothing,
+        Type = Clothing,
+        DisplayName = The Range Staff Uniform,
+        ClothingItem = Jacket_TheRange,
+        BodyLocation = JacketSuit,
+        BloodLocation = Jacket,
+		Icon = TheRange,
+        RunSpeedModifier = 0.95,
+        CombatSpeedModifier = 0.95,
+        ScratchDefense = 20,
+        NeckProtectionModifier = 0.5,
+        Insulation = 0.25,
+        WindResistance = 0.15,
+        FabricType = Cotton,
+        Weight = 2,
+        WorldStaticModel = SuitJacket_Ground,
+    }
+
+	item Jacket_JimAdmin
+    {
+        DisplayCategory = Clothing,
+        Type = Clothing,
+        DisplayName = Paradise Admin Jacket,
+        ClothingItem = Jacket_JimAdmin,
+        BodyLocation = JacketSuit,
+        BloodLocation = Jacket,
+		Icon = JimAdmin,
+        RunSpeedModifier = 0.95,
+        CombatSpeedModifier = 0.95,
+        ScratchDefense = 20,
+        NeckProtectionModifier = 0.5,
+        Insulation = 0.55,
+        WindResistance = 0.45,
+        FabricType = Cotton,
+        Weight = 2,
+        WorldStaticModel = SuitJacket_Ground,
+    }
+
+    item HoodieDOWN_ParadiseZ
+    {
+        DisplayName = Paradise Server Hoodie,
+        DisplayCategory = Clothing,
+        Type = Clothing,        
+        ClothingItem = HoodieDOWN_ParadiseZ,
+        ClothingItemExtra = HoodieUP_ParadiseZ,
+        ClothingItemExtraOption = UpHoodie,
+        clothingExtraSubmenu = DownHoodie,
+        BodyLocation = Sweater,
+        BloodLocation = Jumper,
+        Icon = HoodieWhite,
+        ScratchDefense = 10,
+        NeckProtectionModifier = 0.5,
+        Insulation = 0.6,
+        WindResistance = 0.25,
+        FabricType = Cotton,
+        WorldStaticModel = Hoodie_Ground,
+    }
+    item HoodieUP_ParadiseZ
+    {
+        DisplayName = Paradise Server Hoodie,
+        DisplayCategory = Clothing,
+        Type = Clothing,        
+        ClothingItem = HoodieUP_ParadiseZ,
+        ClothingItemExtra = HoodieDOWN_ParadiseZ,
+        ClothingItemExtraOption = DownHoodie,
+        clothingExtraSubmenu = UpHoodie,
+        BodyLocation = SweaterHat,
+        BloodLocation = Jumper;FullHelmet,
+        Icon = HoodieWhite,
+        ScratchDefense = 10,
+        Insulation = 0.55,
+        WindResistance = 0.2,
+        FabricType = Cotton,
+        WorldStaticModel = Hoodie_Ground,
+    }
+
+
+    item HoodieDOWN_Punisher
+    {
+        DisplayName = Punisher Hoodie,
+        DisplayCategory = Clothing,
+        Type = Clothing,        
+        ClothingItem = HoodieDOWN_Punisher,
+        ClothingItemExtra = HoodieUP_Punisher,
+        ClothingItemExtraOption = UpHoodie,
+        clothingExtraSubmenu = DownHoodie,
+        BodyLocation = Sweater,
+        BloodLocation = Jumper,
+        Icon = Hoodie_Punisher,
+        ScratchDefense = 10,
+        NeckProtectionModifier = 0.5,
+        Insulation = 0.6,
+        WindResistance = 0.25,
+        FabricType = Cotton,
+        WorldStaticModel = Hoodie_Ground,
+    }
+
+    item HoodieUP_Punisher
+    {
+        DisplayName = Punisher Hoodie,
+        DisplayCategory = Clothing,
+        Type = Clothing,        
+        ClothingItem = HoodieUP_Punisher,
+        ClothingItemExtra = HoodieDOWN_Punisher,
+        ClothingItemExtraOption = DownHoodie,
+        clothingExtraSubmenu = UpHoodie,
+        BodyLocation = SweaterHat,
+        BloodLocation = Jumper;FullHelmet,
+        Icon = Hoodie_Punisher,
+        ScratchDefense = 10,
+        Insulation = 0.55,
+        WindResistance = 0.2,
+        FabricType = Cotton,
+        WorldStaticModel = Hoodie_Ground,
+    }
+
+
+    item HoodieDOWN_NF
+    {
+        DisplayName = NF Hoodie,
+        DisplayCategory = Clothing,
+        Type = Clothing,        
+        ClothingItem = HoodieDOWN_NF,
+        ClothingItemExtra = HoodieUP_NF,
+        ClothingItemExtraOption = UpHoodie,
+        clothingExtraSubmenu = DownHoodie,
+        BodyLocation = Sweater,
+        BloodLocation = Jumper,
+        Icon = Hoodie_NF,
+        ScratchDefense = 10,
+        NeckProtectionModifier = 0.5,
+        Insulation = 0.6,
+        WindResistance = 0.25,
+        FabricType = Cotton,
+        WorldStaticModel = Hoodie_Ground,
+    }
+
+    item HoodieUP_NF
+    {
+        DisplayName = NF Hoodie,
+        DisplayCategory = Clothing,
+        Type = Clothing,        
+        ClothingItem = HoodieUP_NF,
+        ClothingItemExtra = HoodieDOWN_NF,
+        ClothingItemExtraOption = DownHoodie,
+        clothingExtraSubmenu = UpHoodie,
+        BodyLocation = SweaterHat,
+        BloodLocation = Jumper;FullHelmet,
+        Icon = Hoodie_NF,
+        ScratchDefense = 10,
+        Insulation = 0.55,
+        WindResistance = 0.2,
+        FabricType = Cotton,
+        WorldStaticModel = Hoodie_Ground,
+    }
+
+
+
+	item Hat_BalaclavaGhost
+	{
+	    DisplayCategory = Accessory,
+		Type = Clothing,
+		DisplayName = Balaclava,
+		ClothingItem = Hat_BalaclavaGhost,
+		BodyLocation = Mask,
+		BloodLocation = Head,
+		Icon = BalaclavaGhost,
+		CanHaveHoles = false,
+        Insulation = 1.0,
+        WindResistance = 1.0,
+        WaterResistance = 0.5,
+        WorldStaticModel = BalaclavaFull_Ground,
+	}
+
+
+
+
+
+	model TurtBag_WorldStatic
+	{
+		mesh = WorldItems/TurtBag_WorldStatic,
+		scale = 0.75,
+	}
+
+	item TurtBag
+	{
+		DisplayCategory = Bag,
+		Type = Container,
+		DisplayName = Turtle Backpack,
+		ClothingItem = TurtBag,
+		CanBeEquipped = Back,
+		WeightReduction = 90,
+		Weight = 2,
+		Capacity = 36,
+		Icon = TurtBag,
+		OpenSound = OpenBag,
+		CloseSound = CloseBag,
+		PutInSound = PutItemInBag,
+		BloodLocation = Bag,
+		RunSpeedModifier = 0.94,
+		CanHaveHoles = false,
+		AttachmentReplacement = Bag,
+		ReplaceInSecondHand = TurtBag_LHand holdingbagleft,
+		ReplaceInPrimaryHand = TurtBag_RHand holdingbagright,
+		WorldStaticModel = TurtBag_WorldStatic,
+		Tooltip = Are you TURTLEY enough for the TURTLE club?,
+	}
+
+}
