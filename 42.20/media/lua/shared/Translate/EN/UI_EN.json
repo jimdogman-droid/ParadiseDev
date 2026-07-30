@@ -1,6 +1,4 @@
 {
-
-
     "UI_userpanel_tickets": "Paradise Tickets",
     "UI_trait_TheRangeStaff": "The Range Staff",
     "UI_trait_TheRangeStaffDesc": "The Range Staff.",
@@ -34,7 +32,7 @@
     "UI_GameLoad_KickChecksum" : "Paradise Needs A Restart. Contact Admins",
     "UI_Policy_Ban" : "You're no longer welcome in Paradise. Bye!",
     "UI_GameLoad_UnexpectedError1" : "Paradise is under maintenance. Touch grass or better yet smoke it.",
-    "UI_GameLoad_UnexpectedError2": "The following file may contain useful information about this error so show it to Glytch3r:",
+    "UI_GameLoad_UnexpectedError2": "The following file may contain useful information about this error so show it to Glytch3r.",
     "UI_EpilepsyWarning_1": "IMPORTANT SLEEP DEPRIVATION WARNING - PLEASE READ",
     "UI_EpilepsyWarning_2": "Jim hated the epilepsy warning so Glytch3r replaced it.",
     "UI_EpilepsyWarning_3": "This game may contain 'just one more day' syndrome, causing severe sleep deprivation, forgotten responsibilities,",
