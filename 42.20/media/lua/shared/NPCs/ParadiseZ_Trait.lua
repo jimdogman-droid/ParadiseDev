@@ -1,4 +1,4 @@
-
+--[[ 
 
 Events.OnGameBoot.Add(function()
 
@@ -23,3 +23,4 @@ Events.OnGameBoot.Add(function()
 		BaseGameCharacterDetails.SetTraitDescription(trait)
 	end
 end)
+ ]]

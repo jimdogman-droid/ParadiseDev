@@ -78,6 +78,7 @@ function ParadiseZ.doSpawnerPicker(fType)
         end
     end)
 end
+--[[ 
 -----------------------            ---------------------------
 ParadiseZColorPanel = ISCollapsableWindow:derive("ParadiseZColorPanel")
 
@@ -245,7 +246,7 @@ function ParadiseZColorPanel:new(fType)
     o:setResizable(false)
 
     return o
-end
+end 
 -----------------------            ---------------------------
 function ParadiseZ.openHSVPanel(fType)
     ParadiseZ.closeHSVPanel()
@@ -278,6 +279,8 @@ function ParadiseZ.doColoredSpawner()
     ParadiseZ.colorPanel:initialise()
     ParadiseZ.colorPanel:addToUIManager()
 end
+]]
+
 -----------------------            ---------------------------
 ParadiseZ.ZoneColorList = {
     HQ = { r = 0, g = 0, b = 1 },
