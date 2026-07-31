@@ -1,0 +1,45 @@
+module ParadiseDev
+{
+    /* This definition makes TheRangeStaff appear in character creation.
+       It intentionally has no gameplay effects beyond its 1-point cost. */
+    character_trait_definition ParadiseDev:TheRangeStaff
+    {
+        CharacterTrait = ParadiseDev:TheRangeStaff,
+        IsProfessionTrait = false,
+        DisabledInMultiplayer = false,
+        Cost = 1,
+        UIName = UI_trait_ParadiseDev_TheRangeStaff,
+        UIDescription = UI_trait_ParadiseDev_TheRangeStaffDesc,
+    }
+    character_trait_definition ParadiseDev:Caged
+    {
+        CharacterTrait = ParadiseDev:Caged,
+        IsProfessionTrait = false,
+        DisabledInMultiplayer = false,
+        Cost = 1,
+        UIName = UI_trait_ParadiseDev_Caged,
+        UIDescription = UI_trait_ParadiseDev_CagedDesc,
+    }
+
+    character_trait_definition ParadiseDev:InjuredPvP
+    {
+        CharacterTrait = ParadiseDev:InjuredPvP,
+        IsProfessionTrait = false,
+        DisabledInMultiplayer = false,
+        Cost = 1,
+        UIName = UI_trait_ParadiseDev_InjuredPvP,
+        UIDescription = UI_trait_ParadiseDev_InjuredPvPDesc,
+
+    }
+
+    character_trait_definition ParadiseDev:PvE
+    {
+        CharacterTrait = ParadiseDev:PvE,
+        IsProfessionTrait = false,
+        DisabledInMultiplayer = false,
+        Cost = 1,
+        UIName = UI_trait_ParadiseDev_PvE,
+        UIDescription = UI_trait_ParadiseDev_PvEDesc,
+
+    }
+}

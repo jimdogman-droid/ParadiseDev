@@ -1,13 +1,13 @@
 {
     "UI_userpanel_tickets": "Paradise Tickets",
-    "UI_trait_TheRangeStaff": "The Range Staff",
-    "UI_trait_TheRangeStaffDesc": "The Range Staff.",
-    "UI_trait_Caged": "Caged",
-    "UI_trait_CagedDesc": "May not leave Cage Zones.",
-    "UI_trait_PvE": "PvE",
-    "UI_trait_PvEDesc": "Cannot Enter PvP Zone. Will not be able to engage in PvP.",
-    "UI_trait_InjuredPvP": "Injured PvP",
-    "UI_trait_InjuredPvPDesc": "Use PvP Medkit.",
+    "UI_trait_ParadiseDev_TheRangeStaff": "The Range Staff",
+    "UI_trait_ParadiseDev_TheRangeStaffDesc": "The Range Staff.",
+    "UI_trait_ParadiseDev_Caged": "Caged",
+    "UI_trait_ParadiseDev_CagedDesc": "May not leave Cage Zones.",
+    "UI_trait_ParadiseDev_PvE": "PvE",
+    "UI_trait_ParadiseDev_PvEDesc": "Cannot Enter PvP Zone. Will not be able to engage in PvP.",
+    "UI_trait_ParadiseDev_InjuredPvP": "Injured PvP",
+    "UI_trait_ParadiseDev_InjuredPvPDesc": "Use PvP Medkit.",
     "UI_ClickToSkip": "Enter Paradise!",
     "UI_Tooltip_Popup": "Hey noob Do you want a tutorial?",    
     "UI_mainscreen_tutorial": "TUTORIAL",
@@ -42,3 +42,4 @@
     "UI_EpilepsyWarning_7": "If you catch yourself saying 'I'll stop after this house' for the tenth time, it's recommended you save,",
     "UI_EpilepsyWarning_8": "go to bed immediately, and remember that the zombies will still be there tomorrow."
 }
+
