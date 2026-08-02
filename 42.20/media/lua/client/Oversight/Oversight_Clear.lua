@@ -489,6 +489,7 @@ function ParadiseZ.ClearLearned()
 end
 
 function ParadiseZ.ClearTraits()
+--[[ 
     local pl = getPlayer() 
     if not pl then return end
     for i = TraitFactory.getTraits():size()-1, 0, -1 do
@@ -500,6 +501,7 @@ function ParadiseZ.ClearTraits()
     end
     pl:addLineChatElement("All Traits Removed")
     sendPlayerExtraInfo(pl)
+ ]]
 end
 
 function ParadiseZ.ClearPerks()

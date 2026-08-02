@@ -42,7 +42,6 @@ function clip(var)
     end
 end
 
-
 function ParadiseZ.printTable(t, indent)
     indent = indent or 0
     local indentStr = string.rep("  ", indent)

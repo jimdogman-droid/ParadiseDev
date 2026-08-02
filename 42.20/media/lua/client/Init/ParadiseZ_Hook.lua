@@ -5,8 +5,8 @@ ParadiseZ = ParadiseZ or {}
 function ParadiseZ.isAdm()
     return string.lower(getPlayer():getAccessLevel()) == "admin"
 end
+function ParadiseZ.hookMain()
 
-Events.OnGameStart.Add(function()
     
 --[[ 
     ParadiseZ.ISBuildMenucanBuild = ISBuildMenu.canBuild
@@ -185,7 +185,9 @@ Events.OnGameStart.Add(function()
         return ParadiseZ.ISDestroyCursorcanDestroy(self, obj)
     end
     
-end)
+end
+Events.OnGameStart.Add(ParadiseZ.hookMain)
+
 -----------------------            ---------------------------
 function ParadiseZ.hookSafety()
     function ISSafetyUI:onMouseUp(x, y)

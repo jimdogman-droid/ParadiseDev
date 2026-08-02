@@ -1,42 +1,44 @@
-module Base
+module ParadiseDev
 {
-
-
-    character_trait_definition base:TheRangeStaff
+    character_trait_definition ParadiseDev:TheRangeStaff
     {
-        IsProfessionTrait = true,
+        CharacterTrait = ParadiseDev:TheRangeStaff,
+        IsProfessionTrait = false,
         DisabledInMultiplayer = false,
-        CharacterTrait = base:TheRangeStaff,
-        Cost = 0,
-        UIName = UI_trait_ParadiseDev_TheRangeStaff,
-        UIDescription = UI_trait_ParadiseDev_TheRangeStaffDesc,
+        Cost = 1,
+        UIName = UI_trait_TheRangeStaff,
+        UIDescription = UI_trait_TheRangeStaffDesc,
     }
-    character_trait_definition base:InjuredPvP
+    character_trait_definition ParadiseDev:Caged
     {
-        IsProfessionTrait = true,
+        CharacterTrait = ParadiseDev:Caged,
+        IsProfessionTrait = false,
         DisabledInMultiplayer = false,
-        CharacterTrait = base:InjuredPvP,
-        Cost = 0,
-        UIName = UI_trait_ParadiseDev_InjuredPvP,
-        UIDescription = UI_trait_ParadiseDev_InjuredPvPDesc,
+        Cost = 2,
+        UIName = UI_trait_Caged,
+        UIDescription = UI_trait_CagedDesc,
     }
 
-    character_trait_definition base:PvE
+
+
+    character_trait_definition ParadiseDev:InjuredPvP
     {
-        IsProfessionTrait = true,
+        CharacterTrait = ParadiseDev:InjuredPvP,
+        IsProfessionTrait = false,
         DisabledInMultiplayer = false,
-        CharacterTrait = base:PvE,
         Cost = -1,
-        UIName = UI_trait_ParadiseDev_PvE,
-        UIDescription = UI_trait_ParadiseDev_PvEdesc,
+        UIName = UI_trait_InjuredPvP,
+        UIDescription = UI_trait_InjuredPvPDesc,
     }
-    character_trait_definition base:Caged
+    character_trait_definition ParadiseDev:PvE
     {
-        IsProfessionTrait = true,
+        CharacterTrait = ParadiseDev:PvE,
+        IsProfessionTrait = false,
         DisabledInMultiplayer = false,
-        CharacterTrait = base:Caged,
-        Cost = 0,
-        UIName = UI_trait_ParadiseDev_Caged,
-        UIDescription = UI_trait_ParadiseDev_CagedDesc,
+        Cost = -2,
+        UIName = UI_trait_PvE,
+        UIDescription = UI_trait_PvEDesc,
     }
+
+
 }

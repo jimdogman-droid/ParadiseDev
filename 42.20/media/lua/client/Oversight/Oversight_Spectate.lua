@@ -41,7 +41,9 @@ function ISMiniScoreboardUI:doPlayerListContextMenu(targPl, x, y)
         end);
         local targPlObj = getPlayerFromUsername(targUser)
         if targPlObj then
-            local isCaged = targPlObj:getTraits():contains("Caged")
+            local isCaged = ParadiseZ.isHasTrait("ParadiseDev:Caged") -- targPlObj:getTraits():contains("Caged")
+        
+
             local cageLabel = isCaged and "Uncage: "..tostring(targUser) or "Cage: "..tostring(targUser)
             context:addOption(cageLabel, self, function()
                 ParadiseZ.setCaged(targUser, not isCaged)

@@ -1,13 +1,21 @@
 {
     "UI_userpanel_tickets": "Paradise Tickets",
-    "UI_trait_ParadiseDev_TheRangeStaff": "The Range Staff",
-    "UI_trait_ParadiseDev_TheRangeStaffDesc": "The Range Staff.",
-    "UI_trait_ParadiseDev_Caged": "Caged",
-    "UI_trait_ParadiseDev_CagedDesc": "May not leave Cage Zones.",
-    "UI_trait_ParadiseDev_PvE": "PvE",
-    "UI_trait_ParadiseDev_PvEDesc": "Cannot Enter PvP Zone. Will not be able to engage in PvP.",
-    "UI_trait_ParadiseDev_InjuredPvP": "Injured PvP",
-    "UI_trait_ParadiseDev_InjuredPvPDesc": "Use PvP Medkit.",
+
+    "UI_trait_TheRangeStaff": "The Range Staff",
+    "UI_trait_TheRangeStaffDesc": "The Range Staff.",
+
+    "UI_trait_Caged": "Caged",
+    "UI_trait_CagedDesc": "May not leave Cage Zones.",
+
+    "UI_trait_InjuredPvP": "Injured PvP",
+    "UI_trait_InjuredPvPDesc": "Use PvP Medkit",
+
+    "UI_trait_PvE": "PvE",
+    "UI_trait_PvEDesc": "Cannot Enter PvP Zone. Will not be able to engage in PvP",
+
+
+
+
     "UI_ClickToSkip": "Enter Paradise!",
     "UI_Tooltip_Popup": "Hey noob Do you want a tutorial?",    
     "UI_mainscreen_tutorial": "TUTORIAL",
@@ -37,9 +45,9 @@
     "UI_EpilepsyWarning_2": "Jim hated the epilepsy warning so Glytch3r replaced it.",
     "UI_EpilepsyWarning_3": "This game may contain 'just one more day' syndrome, causing severe sleep deprivation, forgotten responsibilities,",
     "UI_EpilepsyWarning_4": "and repeated promises to quit after the next loot run. Side effects may include seeing zombies when you close your eyes.",
-    "UI_EpilepsyWarning_5": "If you have work, school, or any plans tomorrow, you should probably reconsider launching the game.",
+    "UI_EpilepsyWarning_5": "If you have work, school, or any plans tomorrow, you should probably reconsider future life choices.",
     "UI_EpilepsyWarning_6": "You might want to contact admin if you need to smoke weed or some shit.",
-    "UI_EpilepsyWarning_7": "If you catch yourself saying 'I'll stop after this house' for the tenth time, it's recommended you save,",
-    "UI_EpilepsyWarning_8": "go to bed immediately, and remember that the zombies will still be there tomorrow."
+    "UI_EpilepsyWarning_7": "Going to bed should be your priors, the zombies will still be there tomorrow.",
+    "UI_EpilepsyWarning_8": "If you read this long ass useless message more than once then you might actually be infected with boredom."
 }
 

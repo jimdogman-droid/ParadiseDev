@@ -105,6 +105,7 @@ end
 Events.OnInitGlobalModData.Add(ParadiseZ.DataInit)
 
 function ParadiseZ.RecieveData(key, data)
+    if not data then return end
     if key == "ParadiseZ_ZoneData" then
         if ModData.exists("ParadiseZ_ZoneData") then ModData.remove("ParadiseZ_ZoneData"); end
         ModData.add("ParadiseZ_ZoneData", data) 

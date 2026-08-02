@@ -46,7 +46,7 @@ function ParadiseZ.buff()
             end
         end
     end
-
+--[[ 
     for i=0,TraitFactory.getTraits():size()-1 do
         local trait = TraitFactory.getTraits():get(i);
         if trait:getCost() >= 0 then
@@ -54,7 +54,7 @@ function ParadiseZ.buff()
         else
             if pl:HasTrait(trait:getType()) then  pl:getTraits():remove(trait:getType()) end
         end
-    end
+    end ]]
 end
 
 

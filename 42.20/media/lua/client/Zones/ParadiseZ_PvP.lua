@@ -78,6 +78,7 @@ function ParadiseZ.pvpHit(char, targ, wpn, damage)
         md.LifePoints = math.max(lowest, (md.LifePoints or 100) - (dmg+bonus))
         md.LifeBarFlash = 0.4
         if ParadiseZ.doRoll(SandboxVars.ParadiseZpvp.PvPInjuryChance) and isFirearm then
+        
             if not targ:HasTrait('InjuredPvP') then
                 targ:getTraits():add('InjuredPvP')
                 targ:addLineChatElement('PvP Injured')

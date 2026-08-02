@@ -582,3 +582,19 @@ function ParadiseZ.getPointer()
 	end
 	return nil
 end
+
+function ParadiseZ.pickBldg()
+	if not isIngameState() then return nil end
+	local sq = getPointer()
+	local bldg = nil
+	if sq then
+		local x, y = sq:getX(), sq:getY()
+		if x and y then
+			bldg = getWorld():getMetaGrid():getAssociatedBuildingAt(x,y)	
+		end
+	end
+	return bldg
+end
+
+
+

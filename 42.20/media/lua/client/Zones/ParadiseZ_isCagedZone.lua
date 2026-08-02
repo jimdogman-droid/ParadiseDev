@@ -112,7 +112,9 @@ end
 function ParadiseZ.isCagedPl(pl)
     pl = pl or getPlayer()
     if not pl then return false end
-    return pl:getTraits():contains("Caged")
+    local isCaged = ParadiseZ.isHasTrait("ParadiseDev:Caged") -- targPlObj:getTraits():contains("Caged")
+
+    return isCaged
 end
 
 function ParadiseZ.setCaged(targUser, bool)
